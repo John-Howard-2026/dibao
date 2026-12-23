@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#2F6BFF</color>
+    <color name="brand_dark">#1E4FCC</color>
+    <color name="brand_light">#EDF2FF</color>
+
+    <color name="app_bg">#F4F5F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_pressed">#EEF0F3</color>
+
+    <color name="text_primary">#1A1D21</color>
+    <color name="text_secondary">#6B7480</color>
+    <color name="text_hint">#9AA2AC</color>
+    <color name="icon_on_brand">#FFFFFF</color>
+
+    <color name="divider">#E6E8EB</color>
+
+    <color name="bubble_ai">#FFFFFF</color>
+    <color name="bubble_user">#DCE7FF</color>
+</resources>

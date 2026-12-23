@@ -1,0 +1,26 @@
+// 文件：app/build.gradle
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.dibao.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.dibao.app"
+        minSdk 21
+        targetSdk 34
+        versionCode 111
+        versionName "7.0.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // 【重要】这里留空，不引入 appcompat，避免 AIDE 报错
+}

@@ -1,0 +1,5 @@
+IP geolocation data: assets/ipcountry.dat
+Source: DB-IP (https://db-ip.com) - "IP Geolocation by DB-IP"
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Generated from dbip-country-lite (2026-09), IPv4 only.

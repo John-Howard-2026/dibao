@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>首页</title>
+<style>
+  :root {
+    --brand: #2F6BFF;
+    --brand-dark: #1E4FCC;
+    --bg: #F4F5F7;
+    --surface: #FFFFFF;
+    --text: #1A1D21;
+    --secondary: #6B7480;
+    --hint: #9AA2AC;
+    --divider: #E6E8EB;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Helvetica Neue", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+    padding: 28px 16px 32px;
+  }
+  .brand { display: flex; align-items: center; margin-bottom: 22px; }
+  .logo {
+    width: 28px; height: 28px; border-radius: 8px; background: var(--brand);
+    color: #fff; font-size: 15px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .brand-name { margin-left: 8px; font-size: 17px; font-weight: 700; letter-spacing: .5px; }
+  .search {
+    display: flex; align-items: center; background: var(--surface);
+    border: 1px solid var(--divider); border-radius: 14px;
+    padding: 6px 6px 6px 14px;
+    box-shadow: 0 2px 10px rgba(24, 40, 80, .06);
+  }
+  .search input {
+    flex: 1; min-width: 0; border: 0; outline: 0; background: transparent;
+    font-size: 15px; color: var(--text); padding: 10px 0;
+  }
+  .search input::placeholder { color: var(--hint); }
+  .search button {
+    flex: 0 0 auto; border: 0; border-radius: 10px; background: var(--brand);
+    color: #fff; font-size: 14px; font-weight: 600; padding: 10px 16px;
+  }
+  .search button:active { background: var(--brand-dark); }
+  section { margin-top: 26px; }
+  h2 { margin: 0 0 10px 2px; font-size: 13px; font-weight: 600; color: var(--secondary); letter-spacing: .5px; }
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .tile { background: var(--surface); border-radius: 14px; padding: 12px 6px 10px; text-align: center; }
+  .tile:active { background: #EEF0F3; }
+  .tile .ico {
+    width: 36px; height: 36px; border-radius: 10px; margin: 0 auto 8px;
+    background: var(--brand); color: #fff; font-size: 16px; font-weight: 600;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .tile .name { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .list { background: var(--surface); border-radius: 14px; overflow: hidden; }
+  .row { display: flex; align-items: center; padding: 13px 14px; }
+  .row + .row { border-top: 1px solid var(--divider); }
+  .row:active { background: #EEF0F3; }
+  .dot { flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: var(--brand); opacity: .55; }
+  .meta { flex: 1; min-width: 0; margin-left: 12px; }
+  .meta .t { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .meta .u { margin-top: 2px; font-size: 12px; color: var(--secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .empty { background: var(--surface); border-radius: 14px; padding: 20px 14px; text-align: center; color: var(--hint); font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="brand">
+    <div class="logo">堡</div>
+    <div class="brand-name">地堡浏览器</div>
+  </div>
+
+  <div class="search">
+    <input id="q" type="text" placeholder="搜索或输入网址" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+    <button id="go" type="button">搜索</button>
+  </div>
+
+  <section>
+    <h2>书签</h2>
+    <div id="bookmarks"></div>
+  </section>
+
+  <section>
+    <h2>最近浏览</h2>
+    <div id="history"></div>
+  </section>
+
+<script>
+(function () {
+  function empty(container, text) {
+    container.innerHTML = '';
+    var d = document.createElement('div');
+    d.className = 'empty';
+    d.textContent = text;
+    container.appendChild(d);
+  }
+
+  function renderBookmarks(items) {
+    var box = document.getElementById('bookmarks');
+    if (!items.length) { empty(box, '还没有书签，用右上角菜单收藏常去的网站'); return; }
+    var grid = document.createElement('div');
+    grid.className = 'tiles';
+    for (var i = 0; i < items.length; i++) {
+      (function (item) {
+        var tile = document.createElement('div');
+        tile.className = 'tile';
+        var ico = document.createElement('div');
+        ico.className = 'ico';
+        ico.textContent = (item.title || item.url || '?').charAt(0);
+        var name = document.createElement('div');
+        name.className = 'name';
+        name.textContent = item.title || item.url;
+        tile.appendChild(ico);
+        tile.appendChild(name);
+        tile.onclick = function () { DiBaoBridge.openUrl(item.url); };
+        grid.appendChild(tile);
+      })(items[i]);
+    }
+    box.innerHTML = '';
+    box.appendChild(grid);
+  }
+
+  function renderHistory(items) {
+    var box = document.getElementById('history');
+    if (!items.length) { empty(box, '还没有浏览记录'); return; }
+    var list = document.createElement('div');
+    list.className = 'list';
+    for (var i = 0; i < items.length; i++) {
+      (function (item) {
+        var row = document.createElement('div');
+        row.className = 'row';
+        var dot = document.createElement('div');
+        dot.className = 'dot';
+        var meta = document.createElement('div');
+        meta.className = 'meta';
+        var t = document.createElement('div');
+        t.className = 't';
+        t.textContent = item.title || item.url;
+        var u = document.createElement('div');
+        u.className = 'u';
+        u.textContent = item.url;
+        meta.appendChild(t);
+        meta.appendChild(u);
+        row.appendChild(dot);
+        row.appendChild(meta);
+        row.onclick = function () { DiBaoBridge.openUrl(item.url); };
+        list.appendChild(row);
+      })(items[i]);
+    }
+    box.innerHTML = '';
+    box.appendChild(list);
+  }
+
+  function search() {
+    var q = document.getElementById('q').value.trim();
+    if (!q) { return; }
+    DiBaoBridge.search(q);
+  }
+
+  document.getElementById('go').onclick = search;
+  document.getElementById('q').addEventListener('keydown', function (e) {
+    if (e.keyCode === 13) { search(); }
+  });
+
+  var data = { bookmarks: [], history: [] };
+  try {
+    var raw = DiBaoBridge.getHomeData();
+    if (raw) { data = JSON.parse(raw); }
+  } catch (e) { }
+  renderBookmarks(data.bookmarks || []);
+  renderHistory(data.history || []);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- 顶部导航栏 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_toolbar"
+            android:elevation="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp">
+
+            <ImageButton
+                android:id="@+id/btnHome"
+                style="@style/NavIconButton"
+                android:contentDescription="@string/nav_home"
+                android:src="@drawable/ic_home" />
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                style="@style/NavIconButton"
+                android:contentDescription="@string/nav_back"
+                android:src="@drawable/ic_back" />
+
+            <ImageButton
+                android:id="@+id/btnForward"
+                style="@style/NavIconButton"
+                android:contentDescription="@string/nav_forward"
+                android:src="@drawable/ic_forward" />
+
+            <ImageButton
+                android:id="@+id/btnRefresh"
+                style="@style/NavIconButton"
+                android:contentDescription="@string/nav_refresh"
+                android:src="@drawable/ic_refresh" />
+
+            <!-- 地址栏 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="2dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_address_bar"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp">
+
+                <ImageButton
+                    android:id="@+id/goButton"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/btn_go"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_search" />
+
+                <EditText
+                    android:id="@+id/urlInput"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:hint="@string/hint_url"
+                    android:imeOptions="actionGo"
+                    android:inputType="textUri"
+                    android:maxLines="1"
+                    android:singleLine="true"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnTabs"
+                style="@style/NavIconButton"
+                android:contentDescription="@string/action_tabs"
+                android:src="@drawable/ic_windows" />
+
+            <ImageButton
+                android:id="@+id/btnMenu"
+                style="@style/NavIconButton"
+                android:contentDescription="@string/nav_menu"
+                android:src="@drawable/ic_more" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:max="100"
+            android:visibility="gone" />
+
+        <FrameLayout
+            android:id="@+id/webViewContainer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- 触发范围原生覆盖层：位于 WebView 之上，可覆盖跨域 iframe 广告 -->
+    <FrameLayout
+        android:id="@+id/adOverlayLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="false"
+        android:focusable="false" />
+
+    <!-- 右下角网速/延迟浮层 -->
+    <TextView
+        android:id="@+id/networkMonitor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_monitor"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:text="Ping: -- ms&#10;网速: -- KB/s"
+        android:textColor="#FFFFFF"
+        android:textSize="10sp" />
+</FrameLayout>

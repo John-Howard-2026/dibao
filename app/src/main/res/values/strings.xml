@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">地堡浏览器</string>
+    <string name="hint_url">搜索或网址</string>
+    <string name="btn_go">前往</string>
+    <string name="tip_empty_url">请输入网址或关键词</string>
+
+    <string name="nav_back">后退</string>
+    <string name="nav_forward">前进</string>
+    <string name="nav_refresh">刷新</string>
+    <string name="nav_stop">停止</string>
+    <string name="nav_menu">菜单</string>
+    <string name="nav_home">首页</string>
+
+    <string name="action_home">主页</string>
+    <string name="action_download">下载管理</string>
+    <string name="action_history">历史记录</string>
+    <string name="action_search_engine">搜索引擎</string>
+    <string name="action_url_test">网址连通性测试</string>
+    <string name="action_ad_overlay_on">标记链接触发范围：开</string>
+    <string name="action_ad_overlay_off">标记链接触发范围：关</string>
+    <string name="tip_ad_overlay_on">已开启触发范围标记（每3秒自动刷新）</string>
+    <string name="tip_ad_overlay_off">已关闭触发范围标记</string>
+    <string name="tip_need_page_first">请先打开一个网页</string>
+
+    <string name="download_title">下载管理</string>
+    <string name="download_empty">暂无下载记录</string>
+    <string name="btn_refresh">刷新</string>
+
+    <string name="action_open">打开</string>
+    <string name="action_copy_link">复制链接地址</string>
+
+    <string name="action_bookmark_add">收藏本页</string>
+    <string name="action_bookmark_remove">取消收藏</string>
+    <string name="action_bookmarks">书签</string>
+    <string name="action_element_block_on">元素屏蔽：开</string>
+    <string name="action_element_block_off">元素屏蔽：关</string>
+    <string name="action_incognito_on">无痕模式：开</string>
+    <string name="action_incognito_off">无痕模式：关</string>
+    <string name="action_clear_site_block">清除本站屏蔽</string>
+
+    <string name="action_tabs">窗口</string>
+    <string name="tabs_title">窗口</string>
+    <string name="tabs_hint">点击切换窗口，长按可关闭</string>
+    <string name="tabs_empty">暂无窗口</string>
+    <string name="tab_current">当前</string>
+    <string name="btn_new_tab">新建窗口</string>
+    <string name="tip_new_tab">已新建窗口</string>
+    <string name="tip_max_tabs">窗口数量已达上限</string>
+    <string name="tip_close_tab_confirm">关闭这个窗口？</string>
+    <string name="tip_tab_closed">已关闭窗口</string>
+
+    <string name="tip_exit_again">再按一次退出应用</string>
+    <string name="force_exit_page_title">无法后退</string>
+    <string name="force_exit_page_message">连续返回都没能离开这个页面，是否强制退出当前网页？</string>
+    <string name="action_force_exit">强制退出</string>
+
+    <string name="menu_open_link">打开链接</string>
+    <string name="menu_download_link">下载链接文件</string>
+    <string name="menu_bookmark_link">收藏此链接</string>
+    <string name="menu_view_image">打开图片</string>
+    <string name="menu_copy_image">复制图片地址</string>
+    <string name="menu_download_image">下载图片</string>
+
+    <string name="tip_link_copied">链接已复制</string>
+    <string name="tip_image_copied">图片地址已复制</string>
+
+    <string name="bookmark_title">书签</string>
+    <string name="bookmark_empty">暂无书签</string>
+    <string name="bookmark_edit_title">编辑书签标题</string>
+    <string name="bookmark_title_hint">书签标题</string>
+    <string name="tip_bookmark_added">已收藏</string>
+    <string name="tip_bookmark_removed">已取消收藏</string>
+    <string name="tip_bookmark_deleted">已删除书签</string>
+
+    <string name="tip_block_on">元素屏蔽已开启，点击页面上要隐藏的元素</string>
+    <string name="tip_block_off">元素屏蔽已关闭</string>
+    <string name="tip_block_added">已屏蔽该元素</string>
+    <string name="tip_block_cleared">已清除本站屏蔽规则</string>
+    <string name="tip_block_none">本站没有屏蔽规则</string>
+
+    <string name="tip_incognito_on">无痕模式已开启</string>
+    <string name="tip_incognito_off">无痕模式已关闭</string>
+
+    <string name="history_title">浏览历史</string>
+    <string name="history_empty">暂无浏览历史</string>
+    <string name="btn_clear_history">清空</string>
+    <string name="tip_history_cleared">历史记录已清空</string>
+
+    <string name="search_engine_title">搜索引擎</string>
+    <string name="btn_add_engine">添加搜索引擎</string>
+    <string name="default_badge">默认</string>
+    <string name="engine_add_title">添加搜索引擎</string>
+    <string name="engine_edit_title">编辑搜索引擎</string>
+    <string name="engine_name_hint">名称，如 百度</string>
+    <string name="engine_url_hint">网址（关键词位置写成 test）</string>
+    <string name="engine_keyword_hint">快捷关键词（可选），如 bd</string>
+    <string name="engine_dialog_hint">把搜索地址里的关键词位置替换为 test</string>
+    <string name="tip_engine_name_empty">请填写名称</string>
+    <string name="tip_engine_url_empty">请填写网址</string>
+    <string name="tip_engine_url_no_test">网址里需要保留一个 test 作为关键词占位</string>
+    <string name="tip_engine_saved">已保存</string>
+    <string name="tip_engine_set_default">已设为默认引擎</string>
+    <string name="tip_engine_deleted">已删除</string>
+    <string name="tip_last_engine_cannot_delete">至少要保留一个搜索引擎</string>
+    <string name="action_set_default">设为默认</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_close">关闭</string>
+    <string name="action_save">保存</string>
+
+    <string name="url_test_title">网址连通性测试</string>
+    <string name="url_test_hint">输入要测试的网址（仅测试连通）</string>
+    <string name="btn_test">测试</string>
+    <string name="tip_test_empty">请输入要测试的网址</string>
+    <string name="tip_testing">正在测试连通性，请稍候…</string>
+
+    <string name="tip_start_download">开始下载…</string>
+    <string name="tip_download_started_title">正在下载文件…</string>
+
+
+    <string name="action_site_permission">网站权限</string>
+    <string name="site_perm_host_unknown">未知网站</string>
+    <string name="site_perm_secure_yes">此页面使用加密连接（https）</string>
+    <string name="site_perm_secure_no">此页面未加密（http），请不要在页面上输入密码</string>
+    <string name="site_perm_geo">定位</string>
+    <string name="site_perm_geo_desc">允许网站获取你当前的位置</string>
+    <string name="site_perm_cam">摄像头</string>
+    <string name="site_perm_cam_desc">允许网站调用摄像头</string>
+    <string name="site_perm_mic">麦克风</string>
+    <string name="site_perm_mic_desc">允许网站录音</string>
+    <string name="tip_perm_denied_once">此网站请求「%1$s」权限，已被拒绝。可在 菜单 → 网站权限 里开启</string>
+    <string name="tip_perm_sys_denied">系统未授予「%1$s」权限，请先允许后再试</string>
+    <string name="tip_perm_on">已允许「%1$s」</string>
+    <string name="tip_perm_off">已拒绝「%1$s」</string>
+
+
+    <string name="action_media_extract">资源提取</string>
+    <string name="media_title">页面里的媒体资源</string>
+    <string name="media_empty">页面里没发现可提取的媒体</string>
+    <string name="media_scanning">正在扫描页面…</string>
+    <string name="media_download">下载</string>
+    <string name="media_hls_download">下载并合并(HLS)</string>
+    <string name="media_copy">复制链接</string>
+    <string name="media_kind_hls">[流]</string>
+    <string name="media_kind_video">[视]</string>
+    <string name="media_kind_audio">[音]</string>
+    <string name="media_hls_reading">正在读取播放列表…</string>
+    <string name="media_hls_progress">已下载分片 %1$d/%2$d</string>
+    <string name="media_hls_no_segments">播放列表里没有分片</string>
+    <string name="media_hls_cancelled">已取消</string>
+    <string name="media_hls_done">合并完成</string>
+    <string name="media_hls_failed">合并失败</string>
+    <string name="media_hls_saved">已保存到：%1$s</string>
+    <string name="tip_media_copied">媒体地址已复制</string>
+    <string name="tip_media_need_http">这个地址不能用这种方式下载</string>
+
+    <string name="download_notification_title">正在下载</string>
+    <string name="download_notification_text">共 %1$d 个任务</string>
+    <string name="download_channel_name">下载</string>
+    <string name="download_saved">已保存到：%1$s</string>
+    <string name="download_cancelled">下载已取消</string>
+    <string name="download_failed">下载失败</string>
+    <string name="download_status_downloading">下载中 %1$d%%</string>
+    <string name="download_status_waiting">等待中…</string>
+    <string name="download_status_done">已完成（点击打开）</string>
+    <string name="download_status_resume">已中断，点击续传</string>
+    <string name="download_size">%1$s / %2$s</string>
+    <string name="download_cancel_confirm">取消这个下载任务？</string>
+    <string name="download_cancel_yes">取消下载</string>
+    <string name="download_cancel_no">继续下载</string>
+    <string name="download_cancelled_toast">已取消下载</string>
+    <string name="download_resume_failed">续传信息已损坏，无法续传</string>
+
+    <string name="title_file_chooser">选择文件</string>
+    <string name="share_title">分享</string>
+    <string name="menu_open_link_new_tab">在新窗口打开</string>
+    <string name="menu_share_link">分享链接</string>
+    <string name="menu_share_image">分享图片链接</string>
+
+    <string name="action_desktop_on">桌面版网站：开</string>
+    <string name="action_desktop_off">桌面版网站：关</string>
+    <string name="tip_desktop_on">已切换为桌面版，正在重新加载</string>
+    <string name="tip_desktop_off">已切换为移动版，正在重新加载</string>
+
+    <string name="action_find">页内查找</string>
+    <string name="find_hint">输入要查找的文字</string>
+    <string name="find_prev">上一处</string>
+    <string name="find_next">下一处</string>
+    <string name="find_count">%1$d/%2$d</string>
+    <string name="find_no_result">无匹配</string>
+
+    <string name="download_publish_failed">保存到下载目录失败</string>
+    <string name="player_title">播放</string>
+    <string name="player_failed">应用内无法播放，改用外部播放器</string>
+    <string name="player_no_external">没有找到能播放这个文件的应用</string>
+    <string name="player_audio_hint">音频</string>
+
+    <string name="error_page_title">网页打不开</string>
+    <string name="error_page_message">无法加载：%1$s</string>
+    <string name="error_ip_country">服务器 IP %1$s 位于 %2$s</string>
+    <string name="error_ip_unknown">服务器 IP %1$s 归属未知</string>
+    <string name="error_ip_resolve_failed">域名解析失败，可能是网络问题</string>
+    <string name="error_ip_v6">服务器使用 IPv6（%1$s），暂不支持查询归属</string>
+    <string name="timeout_page_title">网页加载超时</string>
+    <string name="timeout_page_message">长时间没有响应：%1$s</string>
+
+    <string name="session_restore_title">恢复上次的网页</string>
+    <string name="session_restore_message">上次关闭时有 %1$d 个网页，要恢复吗？</string>
+    <string name="session_restore_apply">恢复</string>
+    <string name="session_restore_skip">不恢复</string>
+    <string name="action_download_settings">下载设置</string>
+    <string name="download_settings_title">下载线程数</string>
+    <string name="download_settings_message">单个文件分块下载线程数（1–16）</string>
+    <string name="download_settings_saved">已保存，线程数：%1$d</string>
+    <string name="action_clear_site_data">清理本站数据</string>
+    <string name="clear_site_title">清理本站数据</string>
+    <string name="clear_site_message">将清除 %1$s 的 Cookie 和本地存储，随后刷新页面。</string>
+    <string name="clear_site_ok">清理并刷新</string>
+    <string name="clear_site_done">已清理本站数据</string>
+    <string name="action_image_extract">提取图片</string>
+    <string name="image_picker_title">网页图片</string>
+    <string name="image_picker_empty">本页没发现图片</string>
+    <string name="image_picker_select_all">全选</string>
+    <string name="image_picker_save">保存所选(%1$d)</string>
+    <string name="image_picker_saved">已开始保存 %1$d 张图片</string>
+    <string name="image_picker_none_selected">请先选择要保存的图片</string>
+    <string name="action_set_home">设为首页</string>
+    <string name="action_reset_home">恢复默认首页</string>
+    <string name="tip_home_set">已把当前网页设为首页</string>
+    <string name="tip_home_reset">已恢复默认首页</string>
+</resources>

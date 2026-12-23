@@ -1,0 +1,12 @@
+build/
+.gradle/
+.idea/
+*.iml
+local.properties
+*.apk
+*.ap_
+*.idsig
+*.class
+*.dex
+*.jb*/
+*.bak
